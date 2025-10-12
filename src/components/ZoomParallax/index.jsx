@@ -73,8 +73,8 @@ export default function Index() {
                                     style={{ opacity: textOpacity, visibility: textVisibility }}
                                 >
                                     <h1>A Glimpse of Love & Celebration</h1>
-                                    <h2>Dive into our extensive gallery and experience the magic we create with every shot. From candid moments to stunning portraits, witness the beauty of weddings through our lens.</h2>
-                                    <button>View Gallery</button>
+                                    <h2>Dive into our extensive gallery and experience the magic we create with every story. From candid moments to stunning portraits, witness the beauty of weddings through our lens.</h2>
+                                    <button><a href="/lgGallery" styles={{textdecoration:'none'}}>View Gallery</a></button>
                                 </motion.div>
                             )}
                         </div>

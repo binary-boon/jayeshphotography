@@ -6,10 +6,10 @@ import { motion } from "framer-motion";
 import Styles from "./servicesection.module.scss"; // your SCSS
 import VideoStyles from "../VideoSlider/VideoSlider.module.scss" // adjust path as needed
 
-import cinematoImg from "../../../public/images/cinematography.jpg";
-import prewedImg from "../../../public/images/prewedding-shoot.jpg";
-import wedPhotoImg from "../../../public/images/wedding_photography.jpg";
-import droneImg from "../../../public/images/drone_shoots.jpg";
+import cinematoImg from "../../../public/images/editorial.jpg";
+import prewedImg from "../../../public/images/pre-wedding.jpg";
+import wedPhotoImg from "../../../public/images/wedding.jpg";
+import droneImg from "../../../public/images/cinematography.jpg";
 
 // Animation variants copied from VideoSlider
 const buttonVariants = {
@@ -29,10 +29,10 @@ const buttonVariants = {
 };
 
 const services = [
-  { id: 1, title: "Pre-Wedding Shoots", img: prewedImg },
-  { id: 2, title: "Cinematography", img: cinematoImg },
+  { id: 1, title: "Pre-Wedding", img: prewedImg },
+  { id: 2, title: "Editorial", img: cinematoImg },
   { id: 3, title: "Wedding Photography", img: wedPhotoImg },
-  { id: 4, title: "Drone Shoots", img: droneImg },
+  { id: 4, title: "Cinematic", img: droneImg },
 ];
 
 const ServiceSection = () => {
@@ -84,7 +84,7 @@ const ServiceSection = () => {
           variants={buttonVariants}
           
         >
-          Get Free Consultation
+          Get in touch
         </motion.button>
       </div>
     </div>

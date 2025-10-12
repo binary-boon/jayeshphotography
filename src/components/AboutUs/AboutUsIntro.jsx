@@ -1,12 +1,12 @@
 import Image from "next/image";
 import styles from "./aboutus.module.css";
-import khaturiaImg from "../../../public/images/about.jpg";
+import khaturiaImg from "../../../public/images/about.jpeg";
 
 const AboutUsIntro = () => {
     return (
         <div className={styles.outerContainer}>
             <div className={styles.imageContainer}>
-                <Image src={khaturiaImg} height={720} width={720} alt="khaturia img" />
+                <Image src={khaturiaImg} height={1280} width={854} alt="khaturia img" />
             </div>
             <div className={styles.KhaturiaInfo}>
                 <h1 className={styles.KhaturiaHeading}>Crafting Memories with Passion</h1>
@@ -17,7 +17,7 @@ const AboutUsIntro = () => {
                     Our team of skilled photographers 
                     and cinematographers work passionately to bring joy to every couple and their families.
                 </h2>
-                <button className={styles.button}>Learn More</button>
+                
             </div>
         </div>
     );

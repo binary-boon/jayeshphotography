@@ -1,8 +1,8 @@
 import React from 'react'
 import styles from "./footer.module.css"
-import { BiLogoInstagramAlt } from "react-icons/bi";
+import { FaInstagramSquare } from "react-icons/fa";
 import { GrGoogle } from "react-icons/gr";
-import { MdEmail, MdMail } from "react-icons/md";
+import { IoMailSharp } from "react-icons/io5";
 import { ImFacebook2 } from "react-icons/im"
 import { FaFacebook } from 'react-icons/fa';
 import Link from 'next/link';
@@ -55,7 +55,7 @@ const Nav = () => {
             </div>
             <div className={styles.socialIcons}>
                 <a href="https://www.instagram.com/jayeshphotography/" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
-                    <BiLogoInstagramAlt size={40}/>
+                    <FaInstagramSquare size={40}/>
                 </a>
                 <a href="https://www.facebook.com/jayeshkhaturiaphotography/" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
                     <ImFacebook2 size={30}/>
@@ -64,7 +64,7 @@ const Nav = () => {
                     <GrGoogle size={30}/>
                 </a>
                 <a href="mailto:jayeshfoto@gmail.com" className={styles.socialLink}>
-                    <MdMail size={40}/>
+                    <IoMailSharp size={30}/>
                 </a>
             </div>
         </div>

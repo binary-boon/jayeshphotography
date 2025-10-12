@@ -3,7 +3,7 @@
 import { ParallaxProvider, Parallax } from 'react-scroll-parallax';
 import styles from './ParallaxSection.module.css';
 import Image from 'next/image';
-import backgroundImg from "../../../public/images/parallax-bg.jpg";
+import backgroundImg from "../../../public/images/parallax-bg.jpeg";
 
 const ParallaxSection = () => {
   const testimonials = [
