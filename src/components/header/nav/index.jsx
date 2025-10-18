@@ -16,7 +16,7 @@ const links = [
   {
     title: "About",
     href: "/AboutUS",
-    src: "about.jpg"
+    src: "about.jpeg"
   },
   
   {

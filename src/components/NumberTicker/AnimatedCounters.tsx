@@ -18,32 +18,26 @@ export default function AnimatedCounters() {
   const counters: CounterItem[] = [
     { 
       label: "Weddings Captured", 
-      number: "500+", 
-      value: 500, 
+      number: "750+", 
+      value: 750, 
       color: "bg-rose-100 text-rose-600",
       icon: "/images/weddings-captured.png"
     },
     { 
-      label: "Happy Clients", 
-      number: "250+", 
-      value: 250, 
+      label: "Covered Destinations", 
+      number: "80+", 
+      value: 80, 
       color: "bg-sky-100 text-sky-600",
-      icon: "/images/happy-clients.png" 
+      icon: "/images/destinations.png" 
     },
     { 
       label: "Years of Experience", 
-      number: "10+", 
-      value: 10, 
+      number: "15+", 
+      value: 15, 
       color: "bg-amber-100 text-amber-600",
       icon: "/images/experience.png"
-    },
-    { 
-      label: "Photos Delivered", 
-      number: "10000+", 
-      value: 10000, 
-      color: "bg-emerald-100 text-emerald-600",
-      icon: "/images/photos-delivered.png"
     }
+    
   ];
 
   // Create the counter component

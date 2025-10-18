@@ -55,11 +55,11 @@ const AboutUS = () => {
           {/* Experience Section */}
           <div className={styles.experienceGrid}>
             <div className={styles.experienceCard}>
-              <h3 className={styles.cardTitle}>10+</h3>
+              <h3 className={styles.cardTitle}>15+</h3>
               <p className={styles.cardText}>Years of Experience</p>
             </div>
             <div className={styles.experienceCard}>
-              <h3 className={styles.cardTitle}>500+</h3>
+              <h3 className={styles.cardTitle}>750+</h3>
               <p className={styles.cardText}>Happy Clients</p>
             </div>
             <div className={styles.experienceCard}>
@@ -72,10 +72,7 @@ const AboutUS = () => {
           <div className={styles.aboutText}>
             <h2 className={styles.sectionTitle}>The Journey</h2>
             <p className={styles.bodyText}>
-              Founded in 2014, our studio began as a passion project between two friends 
-              who shared an obsession with perfect lighting and authentic moments. What started 
-              in a small converted garage has grown into a full-service photography studio 
-              specializing in weddings, portraits, and commercial work.
+              Founded in 2010, our studio began as a passion project driven by a deep love for perfect lighting and authentic moments. Over the years, it has grown into a full-service photography studio specializing in weddings, portraits, and commercial work.
             </p>
             <p className={styles.bodyText}>
               Our approach combines technical excellence with genuine human connection. 
@@ -89,7 +86,7 @@ const AboutUS = () => {
             <div className={styles.founderContent}>
               <div className={styles.founderImage}>
                 <img 
-                  src="/images/about.jpg" 
+                  src="/images/khaturia-suit.jpeg" 
                   alt="Jayesh Khaturia - Founder" 
                   className={styles.founderImagePhoto}
                 />
@@ -123,20 +120,40 @@ const AboutUS = () => {
             </p>
             <div className={styles.locationsList}>
               <div className={styles.locationCard}>
-                <h4 className={styles.locationName}>Fateh Prakash Palace</h4>
-                <p className={styles.locationDetail}>Udaipur, India</p>
+                <h4 className={styles.locationName}>Samode Hotels</h4>
+                <p className={styles.locationDetail}>Jaipur</p>
               </div>
               <div className={styles.locationCard}>
-                <h4 className={styles.locationName}>Radisson Blu</h4>
-                <p className={styles.locationDetail}>Udaipur, India</p>
+                <h4 className={styles.locationName}>The Roseate </h4>
+                <p className={styles.locationDetail}>New Delhi</p>
               </div>
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>Hilton Hotel</h4>
                 <p className={styles.locationDetail}>Bali, Indonesia</p>
               </div>
               <div className={styles.locationCard}>
-                <h4 className={styles.locationName}>Luxury Resorts</h4>
+                <h4 className={styles.locationName}>Sofitel Bahrain Zallaq Thalassa Sea & Spa</h4>
                 <p className={styles.locationDetail}>Bahrain</p>
+              </div>
+
+              <div className={styles.locationCard}>
+                <h4 className={styles.locationName}>JW Marriott </h4>
+                <p className={styles.locationDetail}>Phuket</p>
+              </div>
+
+              <div className={styles.locationCard}>
+                <h4 className={styles.locationName}>Le Méridien Khao Lak Resort & Spa </h4>
+                <p className={styles.locationDetail}>Thailand</p>
+              </div>
+
+              <div className={styles.locationCard}>
+                <h4 className={styles.locationName}>Stone Villas Uluwatu </h4>
+                <p className={styles.locationDetail}>Bali</p>
+              </div>
+
+              <div className={styles.locationCard}>
+                <h4 className={styles.locationName}>The Raffles </h4>
+                <p className={styles.locationDetail}>Udaipur</p>
               </div>
             </div>
           </div>

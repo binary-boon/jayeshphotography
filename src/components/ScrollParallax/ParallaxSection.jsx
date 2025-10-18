@@ -4,30 +4,31 @@ import { ParallaxProvider, Parallax } from 'react-scroll-parallax';
 import styles from './ParallaxSection.module.css';
 import Image from 'next/image';
 import backgroundImg from "../../../public/images/parallax-bg.jpeg";
+import LuxuryButton from '../LuxuryButton/LuxuryButton';
 
 const ParallaxSection = () => {
   const testimonials = [
     {
       id: 1,
-      name: "Priya & Arjun Sharma",
+      name: "Siddhant Taneja",
       location: "Mumbai",
-      text: "Our wedding photography exceeded all expectations! Every precious moment was captured with such artistry and emotion. The team made us feel comfortable throughout the entire celebration.",
+      text: "Great experience with Jayesh and his team! Best pictures and videos for our wedding. Every crew member was experienced and professional. Jayesh himself was always present at all the times during our events and was always available whenever needed.We Highly recommend Jayesh and his team.",
       rating: 5,
       event: "Wedding"
     },
     {
       id: 2,
-      name: "Kavya Reddy",
+      name: "Aarti Doshi",
       location: "Bangalore",
-      text: "The pre-wedding shoot was absolutely magical! The creativity and attention to detail was phenomenal. We couldn't have asked for more beautiful memories to cherish forever.",
+      text: "Jayesh is not only a master behind the camera but also a true professional. His team arrived on time, maintained a friendly and approachable demeanor, and made us feel at ease throughout the session. They patiently listened to our ideas and incorporated them seamlessly into the shoot.",
       rating: 5,
       event: "Pre-Wedding"
     },
     {
       id: 3,
-      name: "Rajesh & Meera Gupta",
+      name: "Harshil Modi",
       location: "Delhi",
-      text: "Professional, creative, and incredibly talented! They captured not just photos, but the essence of our love story. The album is a masterpiece we'll treasure for generations.",
+      text: "They were extremely patient, accommodating and always pushing us to get the best pictures. Loved their candid images and videos too. Our friends and family raved about them during and after the wedding. I would highly recommend them to every couple getting married. ",
       rating: 5,
       event: "Wedding"
     },
@@ -35,9 +36,9 @@ const ParallaxSection = () => {
       id: 4,
       name: "Aishwarya Patel",
       location: "Jaipur",
-      text: "From the engagement ceremony to the reception, every moment was beautifully documented. The candid shots are absolutely stunning and tell our story perfectly.",
+      text: "The cinematography is absolutely stunning! Every shot is like a work of art, capturing the most precious and unforgettable moments of our special day. The way you played with lighting, angles, and those smooth transitions had me completely mesmerized from start to finish. It's like watching a movie, but one that stars US! ",
       rating: 5,
-      event: "Engagement"
+      event: "Cinematography"
     }
   ];
 
@@ -55,16 +56,17 @@ const ParallaxSection = () => {
   return (
     <div className={styles.parallaxContainer}>
       {/* Background Image with Parallax Effect */}
-      <Parallax speed={-8}>
-        <div className={styles.parallaxBackground}>
+      <div className={styles.parallaxBackground}>
+        <Parallax speed={-8} className={styles.parallaxInner}>
           <Image 
             src={backgroundImg} 
             alt="Background" 
             fill 
             style={{ objectFit: 'cover' }}
+            priority
           />
-        </div>
-      </Parallax>
+        </Parallax>
+      </div>
 
       {/* Dark Overlay */}
       <div className={styles.overlay}></div>
@@ -101,7 +103,9 @@ const ParallaxSection = () => {
 
         {/* Call to Action */}
         <div className={styles.cta}>
-          <button className={styles.button}>Visit our Social Media</button>
+            <LuxuryButton href="https://share.google/9xEo9hG4R2tVvalwv" external="true" variant="primaryLight">
+                View More Reviews
+            </LuxuryButton>
         </div>
       </div>
     </div>

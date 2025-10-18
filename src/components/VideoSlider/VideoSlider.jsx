@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { getVideoConfig, handleVideoError, supportsNativeHLS } from '../../lib/videoConfig';
 import styles from './VideoSlider.module.scss';
+import LuxuryButton from '../LuxuryButton/LuxuryButton';
 
 
 const VideoSlider = () => {
@@ -204,12 +205,15 @@ const VideoSlider = () => {
               className={styles.ctaContainer}
               variants={buttonVariants}
             >
-              <button className={styles.primaryBtn}>
-                View Portfolio
-              </button>
-              <button className={styles.secondaryBtn}>
-                Book Session
-              </button>
+              <LuxuryButton href="/lgGallery" variant="primaryLight">
+                View Gallery
+             </LuxuryButton>
+
+              <LuxuryButton href="/Contact" variant="secondaryLight">
+                  Get In Touch
+               </LuxuryButton>
+            
+              
             </motion.div>
           </div>
 
@@ -304,12 +308,13 @@ const VideoSlider = () => {
             className={styles.ctaContainer}
             variants={buttonVariants}
           >
-            <button className={styles.primaryBtn}>
-              View Portfolio
-            </button>
-            <button className={styles.secondaryBtn}>
-              Book Session
-            </button>
+             <LuxuryButton href="/lgGallery" variant="primaryLight">
+                View Gallery
+             </LuxuryButton>
+
+              <LuxuryButton href="/Contact" variant="secondaryLight">
+                  Get In Touch
+               </LuxuryButton>
           </motion.div>
         </div>
 

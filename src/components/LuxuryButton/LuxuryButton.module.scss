@@ -1,0 +1,169 @@
+// LuxuryButton.module.scss
+
+.luxuryButton {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  padding: 1rem 2.5rem;
+  font-family: 'Old_Standard_TT', serif;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  border-radius: 0;
+  white-space: nowrap;
+
+  .buttonText {
+    position: relative;
+    z-index: 2;
+    transition: color 0.4s ease;
+  }
+}
+
+// Primary - Solid dark, becomes transparent on hover
+.primary {
+  background-color: #2C2416;
+  border: 2px solid #2C2416;
+  color: #F0E9DF;
+
+  &:hover {
+    background-color: transparent;
+    color: #2C2416;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(44, 36, 22, 0.2);
+  }
+}
+
+// Secondary - Outlined, becomes solid on hover
+.secondary {
+  background-color: transparent;
+  border: 2px solid #2C2416;
+  color: #2C2416;
+
+  &:hover {
+    background-color: #2C2416;
+    color: #F0E9DF;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(44, 36, 22, 0.2);
+  }
+}
+
+// Outline - Subtle border, glow on hover
+.outline {
+  background-color: transparent;
+  border: 1px solid rgba(44, 36, 22, 0.4);
+  color: #2C2416;
+
+  &:hover {
+    border-color: #2C2416;
+    box-shadow: 0 0 20px rgba(44, 36, 22, 0.15);
+    transform: translateY(-2px);
+  }
+}
+
+// Minimal - Just underline
+.minimal {
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #2C2416;
+  padding: 0.5rem 1rem;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #2C2416;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+
+  &:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+// Accent variant - Rich burgundy for light backgrounds
+.accent {
+  background-color: #3d211e;
+  border: 2px solid #3d211e;
+  color: #F0E9DF;
+
+  &:hover {
+    background-color: transparent;
+    color: #3d211e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(61, 33, 30, 0.25);
+  }
+}
+
+// Light variants for dark backgrounds
+.primaryLight {
+  background-color: #F0E9DF;
+  border: 2px solid #F0E9DF;
+  color: #2C2416;
+
+  &:hover {
+    background-color: transparent;
+    color: #F0E9DF;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(240, 233, 223, 0.3);
+  }
+}
+
+.secondaryLight {
+  background-color: transparent;
+  border: 2px solid #F0E9DF;
+  color: #F0E9DF;
+
+  &:hover {
+    background-color: #F0E9DF;
+    color: #2C2416;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(240, 233, 223, 0.3);
+  }
+}
+
+.outlineLight {
+  background-color: transparent;
+  border: 1px solid rgba(240, 233, 223, 0.5);
+  color: #F0E9DF;
+
+  &:hover {
+    border-color: #F0E9DF;
+    box-shadow: 0 0 20px rgba(240, 233, 223, 0.2);
+    transform: translateY(-2px);
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .luxuryButton {
+    padding: 0.875rem 2rem;
+    font-size: 0.9rem;
+  }
+
+  .minimal {
+    padding: 0.5rem 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .luxuryButton {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.85rem;
+    width: 100%;
+    max-width: 280px;
+  }
+}

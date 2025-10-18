@@ -6,8 +6,9 @@ import Picture4 from '../../../public/images/4.jpg';
 import Picture5 from '../../../public/images/5.jpg';
 import Picture6 from '../../../public/images/6.jpg';
 import Picture7 from '../../../public/images/7.jpg';
+import LuxuryButton from '../LuxuryButton/LuxuryButton';
 import Image from 'next/image';
-import { useScroll, useTransform, motion } from 'framer-motion';
+import { useScroll, useTransform, motion, color } from 'framer-motion';
 import { useRef } from 'react';
 
 export default function Index() {
@@ -74,13 +75,17 @@ export default function Index() {
                                 >
                                     <h1>A Glimpse of Love & Celebration</h1>
                                     <h2>Dive into our extensive gallery and experience the magic we create with every story. From candid moments to stunning portraits, witness the beauty of weddings through our lens.</h2>
-                                    <button><a href="/lgGallery" styles={{textdecoration:'none'}}>View Gallery</a></button>
+                                    
                                 </motion.div>
                             )}
                         </div>
+                                    
                     </motion.div>
+
                 ))}
             </div>
+            
+            
         </div>
     );
 }

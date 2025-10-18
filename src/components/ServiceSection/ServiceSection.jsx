@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 import Styles from "./servicesection.module.scss"; // your SCSS
 import VideoStyles from "../VideoSlider/VideoSlider.module.scss" // adjust path as needed
-
+import LuxuryButton from "../LuxuryButton/LuxuryButton";
 import cinematoImg from "../../../public/images/editorial.jpg";
 import prewedImg from "../../../public/images/pre-wedding.jpg";
 import wedPhotoImg from "../../../public/images/wedding.jpg";
@@ -79,13 +79,9 @@ const ServiceSection = () => {
       </div>
 
       <div className={Styles.btnDiv}>
-        <motion.button
-          className={Styles.btn}
-          variants={buttonVariants}
-          
-        >
-          Get in touch
-        </motion.button>
+        <LuxuryButton href="/lgGallery" variant="primary">
+                View Gallery
+             </LuxuryButton>
       </div>
     </div>
   );

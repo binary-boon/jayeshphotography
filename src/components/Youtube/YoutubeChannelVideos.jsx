@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import styles from './YoutubeVideos.module.css';
+import LuxuryButton from '../LuxuryButton/LuxuryButton';
 
 const YOUTUBE_API_KEY = 'AIzaSyBH4JDT2kfw3g2nQ_SOkZjc2gXqt2KtBZc'; // Replace with your API key
 const CHANNEL_NAME = '@jayesh_photography'; // Replace with your desired channel name
@@ -71,7 +72,10 @@ export default function YouTubeVideos() {
           </div>
         ))}
       </div>
-      <div className='justify-center' ><button className={styles.buttondiv}>Visit our Social Media</button></div>
+      <div className={styles.buttonContainer}>
+      <LuxuryButton href="https://www.youtube.com/c/JayeshPhotography/about" external="true" variant="accent">
+                Explore Social Media
+            </LuxuryButton></div>
     </div>
   );
 }
