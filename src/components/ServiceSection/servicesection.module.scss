@@ -1,13 +1,3 @@
-/* You can delete this if unused now:
-.btn {
-  font-size: 2rem;
-  padding: 1%;
-  background-color: #F0E9DF;
-  color: black;
-  border: none;
-}
-*/
-
 .Servicediv {
   display: flex;
   width: 100%;
@@ -22,16 +12,17 @@
   display: flex;
   width: 100%;
   color: #3c211e;
- 
   flex-direction: column;
   justify-content: center;
   align-items: center;
   margin-bottom: 2%;
+  padding: 0 5%;
 }
 
 .titleDiv h1 {
   font-size: 5rem;
   font-family: 'Moniqa-Heading', serif;
+  text-align: center;
 }
 
 .titleDiv h2 {
@@ -50,6 +41,8 @@
   width: 100%;
   padding: 1%;
   justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
 }
 
 .Servicecomponent h1 {
@@ -60,29 +53,27 @@
 .btnDiv {
   display: flex;
   width: 100%;
-  
   margin-top: 2%;
   justify-content: center;
+  padding: 0 5%;
 }
 
-.btn{
-justify-self: center;
+.btn {
+  justify-self: center;
   align-items: center;
   width: max-content;
   font-size: 2rem;
-   background-color: #3c211e ;
-   color: whitesmoke;
+  background-color: #3c211e;
+  color: whitesmoke;
   padding: 1%;
-  
   font-family: 'Moniqa-Heading', serif;
 }
 
 .btn:hover {
-  background-color: whitesmoke ;
-  color: #3c211e ;
+  background-color: whitesmoke;
+  color: #3c211e;
   border: solid;
   transition: ease-in-out 0.5s;
-  
 }
 
 .serviceInfo {
@@ -90,10 +81,12 @@ justify-self: center;
   color: #3c211e;
   font-family: 'Moniqa-Heading', serif;
   text-align: center;
+  flex: 0 1 auto;
 }
 
 .imgDiv {
   overflow: hidden;
+  border-radius: 8px;
 }
 
 .incSize {
@@ -106,8 +99,164 @@ justify-self: center;
   transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-@media only screen and (max-width: 600px) {
+/* Tablet landscape and smaller desktops (1024px and below) */
+@media only screen and (max-width: 1024px) {
+  .titleDiv h1 {
+    font-size: 4rem;
+  }
+
+  .titleDiv h2 {
+    font-size: 1.6rem;
+    line-height: 2.5ch;
+  }
+
+  .Servicecomponent {
+    gap: 1.5rem;
+  }
+
+  .Servicecomponent h1 {
+    font-size: 2.5rem;
+  }
+
+  .serviceInfo {
+    flex: 0 1 calc(50% - 1.5rem);
+  }
+
+  .imgDiv img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Tablet portrait (768px and below) */
+@media only screen and (max-width: 768px) {
+  .Servicediv {
+    padding-top: 15%;
+    padding-bottom: 15%;
+  }
+
+  .titleDiv {
+    margin-bottom: 5%;
+  }
+
+  .titleDiv h1 {
+    font-size: 3.5rem;
+  }
+
+  .titleDiv h2 {
+    font-size: 1.4rem;
+    line-height: 2.2ch;
+    br {
+      display: none;
+    }
+  }
+
   .Servicecomponent {
     flex-direction: column;
+    gap: 2rem;
+    padding: 5%;
+  }
+
+  .Servicecomponent h1 {
+    font-size: 2.2rem;
+  }
+
+  .serviceInfo {
+    flex: 1 1 100%;
+  }
+
+  .btnDiv {
+    margin-top: 5%;
+  }
+
+  .btn {
+    font-size: 1.8rem;
+    padding: 2% 4%;
+  }
+
+  .orgSize {
+    transform: scale(1.5);
+  }
+}
+
+/* Mobile landscape (600px and below) */
+@media only screen and (max-width: 600px) {
+  .Servicediv {
+    padding-top: 20%;
+    padding-bottom: 20%;
+  }
+
+  .titleDiv h1 {
+    font-size: 2.8rem;
+  }
+
+  .titleDiv h2 {
+    font-size: 1.2rem;
+    line-height: 2ch;
+    letter-spacing: 0.05rem;
+  }
+
+  .Servicecomponent {
+    padding: 5% 3%;
+    gap: 2.5rem;
+  }
+
+  .Servicecomponent h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .btn {
+    font-size: 1.6rem;
+    padding: 3% 6%;
+  }
+}
+
+/* Mobile portrait (480px and below) */
+@media only screen and (max-width: 480px) {
+  .titleDiv h1 {
+    font-size: 2.2rem;
+  }
+
+  .titleDiv h2 {
+    font-size: 1rem;
+    line-height: 1.8ch;
+  }
+
+  .Servicecomponent h1 {
+    font-size: 1.8rem;
+  }
+
+  .btn {
+    font-size: 1.4rem;
+    padding: 4% 8%;
+  }
+
+  .imgDiv {
+    margin-top: 0.5rem;
+  }
+}
+
+/* Small mobile (375px and below) */
+@media only screen and (max-width: 375px) {
+  .titleDiv {
+    padding: 0 3%;
+  }
+
+  .titleDiv h1 {
+    font-size: 2rem;
+  }
+
+  .titleDiv h2 {
+    font-size: 0.9rem;
+  }
+
+  .Servicecomponent h1 {
+    font-size: 1.6rem;
+  }
+
+  .btn {
+    font-size: 1.2rem;
+    padding: 4% 8%;
   }
 }
