@@ -1,6 +1,6 @@
 import VideoSlider from "../components/VideoSlider/VideoSlider";
 import AnimCounter from "../components/NumberTicker/AnimatedCounters"
-import Galleryel from "./gallery"
+import Galleryel from "./gallery/gallery"
 import YouTubeChannelVideos from "../components/Youtube/YoutubeChannelVideos";
 import EnvironmentDebug from "../components/EnvironmentDebug/EnvironmentDebug"
 import MyParallaxProvider from "../components/ScrollParallax/MyParallaxProvider";
@@ -15,8 +15,8 @@ function Home() {
       <AboutUsIntro/>
       <ServiceSection/>
       <Galleryel/>
-      <MyParallaxProvider/>
-      <YouTubeChannelVideos/>
+      <MyParallaxProvider/> 
+      <YouTubeChannelVideos/> 
       
       
     </div>

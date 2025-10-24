@@ -45,7 +45,7 @@ const ServiceSection = () => {
         <h2>
           Step into your own cinematic love story. From grand entrances to quiet
           glances, <br />
-          we capture every detail with artistic precision—turning your
+          we capture every detail with artistic precision—turning your<br />
           once-in-a-lifetime moments into timeless visuals that feel like film
           stills.
         </h2>
@@ -79,7 +79,7 @@ const ServiceSection = () => {
       </div>
 
       <div className={Styles.btnDiv}>
-        <LuxuryButton href="/lgGallery" variant="primary">
+        <LuxuryButton href="/lgGallery" variant="">
                 View Gallery
              </LuxuryButton>
       </div>
