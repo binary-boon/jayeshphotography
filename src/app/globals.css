@@ -21,10 +21,26 @@
   font-style: normal;
 }
 
-/* Default body styles */
+/* Global styles */
+html {
+  max-width: 100%;
+}
+
 body {
   margin: 0;
+  padding: 0;
   background-color: #F0E9DF;
- 
   color: #f4ede7;
+  max-width: 100%;
+  position: relative;
+}
+
+/* Ensure all direct children of body respect viewport width */
+body > * {
+  max-width: 100vw;
+}
+
+/* Box sizing for all elements */
+*, *::before, *::after {
+  box-sizing: border-box;
 }

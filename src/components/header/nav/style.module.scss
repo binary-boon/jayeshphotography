@@ -1,24 +1,58 @@
 .nav{
-   overflow: hidden;
+    overflow: hidden;
+    padding: 20px;
+    box-sizing: border-box;
 
-   .wrapper{
+    .wrapper{
         display: flex;
-        gap: 50px;
-        margin-bottom: 80px;
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 40px;
+        width: 100%;
     }
 
     .container{
         display: flex;
         flex-direction: column;
         justify-content: space-between;
+        width: 100%;
     }
 }
 
+// Tablet breakpoint
+@media only screen and (min-width: 768px) {
+    .nav{
+        padding: 30px;
+
+        .wrapper{
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+    }
+}
+
+// Desktop breakpoint
 @media only screen and (min-width: 1000px) {
     .nav{
+        padding: 40px;
+
         .wrapper{
+            flex-direction: row;
+            gap: 50px;
             margin-bottom: 0px;
             justify-content: space-between;
+        }
+    }
+}
+
+// Small mobile devices
+@media only screen and (max-width: 480px) {
+    .nav{
+        padding: 15px;
+
+        .wrapper{
+            gap: 20px;
+            margin-bottom: 30px;
         }
     }
 }
