@@ -72,7 +72,7 @@ const AboutUS = () => {
           <div className={styles.aboutText}>
             <h2 className={styles.sectionTitle}>The Journey</h2>
             <p className={styles.bodyText}>
-              Founded in 2010, our studio began as a passion project driven by a deep love for perfect lighting and authentic moments. Over the years, it has grown into a full-service photography studio specializing in weddings, portraits, and commercial work.
+              Founded in 2010, our Company began as a passion project driven by a deep love for perfect lighting and authentic moments. Over the years, it has grown into a full-service photography studio specializing in Destination weddings, portraits, and commercial work.
             </p>
             <p className={styles.bodyText}>
               Our approach combines technical excellence with genuine human connection. 
@@ -121,11 +121,11 @@ const AboutUS = () => {
             <div className={styles.locationsList}>
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>Samode Hotels</h4>
-                <p className={styles.locationDetail}>Jaipur</p>
+                <p className={styles.locationDetail}>Jaipur, India</p>
               </div>
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>The Roseate </h4>
-                <p className={styles.locationDetail}>New Delhi</p>
+                <p className={styles.locationDetail}>New Delhi, India</p>
               </div>
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>Hilton Hotel</h4>
@@ -133,27 +133,27 @@ const AboutUS = () => {
               </div>
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>Sofitel Bahrain Zallaq Thalassa Sea & Spa</h4>
-                <p className={styles.locationDetail}>Bahrain</p>
+                <p className={styles.locationDetail}>Manama, Bahrain</p>
               </div>
 
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>JW Marriott </h4>
-                <p className={styles.locationDetail}>Phuket</p>
+                <p className={styles.locationDetail}>Phuket, Thailand</p>
               </div>
 
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>Le Méridien Khao Lak Resort & Spa </h4>
-                <p className={styles.locationDetail}>Thailand</p>
+                <p className={styles.locationDetail}>Phang Nga, Thailand</p>
               </div>
 
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>Stone Villas Uluwatu </h4>
-                <p className={styles.locationDetail}>Bali</p>
+                <p className={styles.locationDetail}>Bali, Indonesia</p>
               </div>
 
               <div className={styles.locationCard}>
                 <h4 className={styles.locationName}>The Raffles </h4>
-                <p className={styles.locationDetail}>Udaipur</p>
+                <p className={styles.locationDetail}>Udaipur, India</p>
               </div>
             </div>
           </div>

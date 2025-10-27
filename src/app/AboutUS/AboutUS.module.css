@@ -276,6 +276,7 @@
   transform: translateY(-2px);
   border-color: rgba(226, 115, 150, 0.4);
   background: rgba(226, 115, 150, 0.15);
+  color: #000000;
 }
 
 .locationName {
@@ -285,6 +286,10 @@
   color: #ffffff;
   margin: 0 0 0.5rem 0;
   font-weight: 400;
+}
+
+.locationName:hover{
+  color: #000;
 }
 
 .locationDetail {
