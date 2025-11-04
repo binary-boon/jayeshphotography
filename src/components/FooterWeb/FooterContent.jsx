@@ -3,7 +3,8 @@ import styles from "./footer.module.css"
 import { FaInstagramSquare } from "react-icons/fa";
 import { GrGoogle } from "react-icons/gr";
 import { IoMailSharp } from "react-icons/io5";
-import { ImFacebook2 } from "react-icons/im"
+import { ImFacebook2 } from "react-icons/im";
+import { IoLogoYoutube } from "react-icons/io";
 import { FaFacebook } from 'react-icons/fa';
 import Link from 'next/link';
 
@@ -63,8 +64,8 @@ const Nav = () => {
                 <a href="https://share.google/1PXLH7zNuMOcIQfKO" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
                     <GrGoogle size={30}/>
                 </a>
-                <a href="mailto:jayeshfoto@gmail.com" className={styles.socialLink}>
-                    <IoMailSharp size={30}/>
+                <a href="https://www.youtube.com/@JayeshPhotography" className={styles.socialLink}>
+                    <IoLogoYoutube size={30}/>
                 </a>
             </div>
         </div>
